@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Xcode: пользовательские данные (схемы, брейкпоинты, состояние UI) и служебные копии файлов
+xcuserdata/
+*.moved-aside
+
+# Сборочные артефакты Xcode и Swift Package Manager
+build/
+DerivedData/
+.build/
+
+# JetBrains IDE
+/.idea/
+
+# Локальные задачи и спецификации
+/.tasks/
+/CLAUDE.md
